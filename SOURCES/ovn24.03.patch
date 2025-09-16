@@ -1533,7 +1533,7 @@ index 378c14d0e..62645bab8 100644
                          continue;
                      }
 
-+                    if (lrp_is_l3dgw(peer)) {
++                    if (is_l3dgw_port(peer)) {
 +                        const char *redirect_type = smap_get(&peer->nbrp->options,
 +                                                            "redirect-type");
 +                        if (redirect_type && !strcasecmp(redirect_type, "bridged")) {
